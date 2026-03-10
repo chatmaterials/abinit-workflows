@@ -1,5 +1,7 @@
 # abinit-workflows
 
+[![CI](https://img.shields.io/github/actions/workflow/status/chatmaterials/abinit-workflows/ci.yml?branch=main&label=CI)](https://github.com/chatmaterials/abinit-workflows/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/chatmaterials/abinit-workflows?display_name=tag)](https://github.com/chatmaterials/abinit-workflows/releases)
+
 Standalone skill for ABINIT setup, staged workflow organization, output review, and restart handling.
 
 ## What This Skill Covers
