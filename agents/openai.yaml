@@ -1,0 +1,5 @@
+interface:
+  display_name: "ABINIT Workflows"
+  short_description: "Build, inspect, and restart ABINIT workflows"
+  brand_color: "#0F766E"
+  default_prompt: "Use $abinit-workflows to prepare, review, or debug an ABINIT workflow."
